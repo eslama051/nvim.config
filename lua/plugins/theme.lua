@@ -1,0 +1,1 @@
+/home/eslam/.config/omarchy/current/theme/neovim.lua
